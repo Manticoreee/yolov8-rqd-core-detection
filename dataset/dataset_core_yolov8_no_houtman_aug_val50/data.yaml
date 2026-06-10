@@ -1,0 +1,7 @@
+path: E:/Yolo/core_rqd_project/dataset_core_yolov8_no_houtman_aug_val50
+train: train/images
+val: valid/images
+
+nc: 1
+names:
+  0: core

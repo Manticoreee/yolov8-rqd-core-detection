@@ -1,0 +1,17 @@
+{
+  "default": {
+    "row_length_mm": 1000,
+    "min_counted_length_mm": 100,
+    "row_count": 6
+  },
+  "groups": {
+    "05GJD001": {
+      "x0_px": 580,
+      "x1000_px": 10560
+    },
+    "GWXP0186": {
+      "x0_px": 460,
+      "x1000_px": 10452
+    }
+  }
+}

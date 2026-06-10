@@ -1,0 +1,7 @@
+images: 50
+mean_abs_error_percent_points: 3.73
+mean_signed_error_percent_points: -0.51
+max_abs_error_percent_points: 16.59
+within_5_percent_points: 41/50
+within_10_percent_points: 45/50
+worst_image: GWXP0186_0016 gt=94.45 pred=77.86 abs_error=16.59
